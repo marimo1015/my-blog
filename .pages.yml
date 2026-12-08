@@ -1,0 +1,34 @@
+content:
+  - name: blog
+    label: ブログ記事管理
+    type: file
+    path: articles.json
+    fields:
+      - name: articles
+        label: 記事一覧
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: 記事番号
+            type: number
+          - name: title
+            label: タイトル
+            type: string
+          - name: category
+            label: カテゴリー
+            type: select
+            options:
+              values: [ゲーム, 日記, 創作]
+          - name: date
+            label: 投稿日
+            type: string
+          - name: icon
+            label: アイコン
+            type: string
+          - name: url
+            label: リンク先
+            type: string
+          - name: body
+            label: 記事本文
+            type: text
