@@ -23,6 +23,15 @@
       "category": "創作",
       "date": "2026/12/05",
       "icon": "🎨"
+    },
+    {
+      "id": 4,
+      "title": "初めてのCMS投稿",
+      "category": "日記",
+      "date": "2026/12/08",
+      "icon": "📖",
+      "url": "\tarticle.html?id=4",
+      "body": "CMSを使って初めて記事を投稿しました！"
     }
   ]
 }
