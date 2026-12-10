@@ -32,6 +32,15 @@
       "icon": "📖",
       "url": "article.html?id=4",
       "body": "CMSを使って初めて記事を投稿しました！"
+    },
+    {
+      "id": 5,
+      "title": "スマホから投稿",
+      "category": "日記",
+      "date": "2026/12/11",
+      "icon": "📖",
+      "url": "article.html?id=5",
+      "body": "テストでスマホから投稿しました！"
     }
   ]
 }
