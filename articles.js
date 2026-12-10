@@ -1,5 +1,5 @@
 async function loadArticles(){
-    const response = await fetch("articles.json");
+    const response = await fetch("articles.json", {cache: "no-store"});
 
     if (!response.ok){
         throw new Error("読み込み失敗");

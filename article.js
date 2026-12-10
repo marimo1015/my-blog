@@ -2,7 +2,7 @@ async function loadArticle() {
     const params = new URLSearchParams(location.search);
     const id = params.get("id");
 
-    const response = await fetch("articles.json");
+    const response = await fetch("articles.json", {cache: "no-store"});
     const data = await response.json();
 
     const article = data.articles.find(
