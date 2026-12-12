@@ -23,12 +23,6 @@ content:
           - name: date
             label: 投稿日
             type: string
-          - name: icon
-            label: アイコン
-            type: string
-          - name: url
-            label: リンク先
-            type: string
           - name: body
             label: 記事本文
             type: text
