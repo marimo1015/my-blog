@@ -6,7 +6,8 @@ async function loadArticles(){
     }
 
     const data = await response.json();
-    const articles = data.articles;
+    const articles = [...data.articles].reverse();
+    articles.sort((a,b) => b.date.localeCompare(a.date));
 
 const list = document.querySelector(".article-list");
 
@@ -22,16 +23,22 @@ if (list) {
 
         const icon = document.createElement("span");
         icon.className = "article-icon";
-        icon.textContent = article.icon;
+        if (article.category === "ゲーム"){
+            icon.textContent = "🎮";
+        } else if (article.category === "日記"){
+            icon.textContent = "📖";
+        } else if (article.category === "創作"){
+            icon.textContent = "🎨";
+        }
 
         const info = document.createElement("div");
         info.className = "article-info";
 
         const title = document.createElement("span");
 
-        if (article.url) {
+        if (article.id) {
             const link = document.createElement("a");
-            link.href = article.url;
+            link.href = "article.html?id="+article.id;
             link.textContent = article.title;
             title.append(link);
         } else {
