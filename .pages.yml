@@ -1,3 +1,6 @@
+media:
+    input: images
+    output: /my-blog/images
 content:
   - name: blog
     label: ブログ記事管理
@@ -26,3 +29,6 @@ content:
           - name: body
             label: 記事本文
             type: text
+          - name: image
+            label: 画像
+            type: image
