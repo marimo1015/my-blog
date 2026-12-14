@@ -42,6 +42,14 @@
       "date": "2026/12/13",
       "body": "記事投稿の簡略化に成功しました！",
       "image": "/my-blog/images/choco_vegw_0327_02.png"
+    },
+    {
+      "id": 7,
+      "title": "スマホから画像投稿練習",
+      "category": "日記",
+      "date": "2026/12/14",
+      "body": "スマホから画像投稿が出来るかのテストです",
+      "image": "/my-blog/images/63E61228-5282-4233-B5B1-925676CAC015.png"
     }
   ]
 }
