@@ -19,6 +19,13 @@ async function loadArticle() {
     document.getElementById("article-date").textContent = article.category + " | " + article.date;
     document.getElementById("article-body").textContent = article.body;
 
+    const image = document.getElementById("article-image");
+
+    if (article.image){
+        image.src = article.image;
+        image.hidden = false;
+    }
+
     document.title = article.title + " - My Blog";
 }
 
