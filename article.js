@@ -6,7 +6,7 @@ async function loadArticle() {
     const data = await response.json();
 
     const article = data.articles.find(
-        item => String(item.id) === id
+        item => String(item.id || item.uuid) === id
     );
     
     if (!article) {

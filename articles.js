@@ -35,10 +35,9 @@ if (list) {
         info.className = "article-info";
 
         const title = document.createElement("span");
-
-        if (article.id) {
+        if (article.id  || article.uuid) {
             const link = document.createElement("a");
-            link.href = "article.html?id="+article.id;
+            link.href = "article.html?id=" + encodeURIComponent(article.id || article.uuid);
             link.textContent = article.title;
             title.append(link);
         } else {
