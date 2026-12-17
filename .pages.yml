@@ -15,9 +15,11 @@ content:
           - name: id
             label: 記事番号
             type: number
+            hidden: true
           - name: uuid
             ladel: 自動生成ID
             type: uuid
+            hidden: true
             options:
               generate: false
           - name: title
