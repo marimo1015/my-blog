@@ -25,7 +25,9 @@ content:
               values: [ゲーム, 日記, 創作]
           - name: date
             label: 投稿日
-            type: string
+            type: date
+            options:
+              format: "yyyy/MM/dd"
           - name: body
             label: 記事本文
             type: text
