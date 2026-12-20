@@ -19,10 +19,26 @@ async function loadArticle() {
     document.getElementById("article-date").textContent = article.category + " | " + article.date;
     document.getElementById("article-body").textContent = article.body;
 
+    const body = document.getElementById("article-body");
+
+    if(typeof window.markdownit ==="function"){
+        const md = window.markdownit({
+            html: false,
+            breaks: true
+        });
+
+        body.innerHTML = md.render(article.body || "");
+        body.classList.add("markdown-body");
+
+        body.querySelectorAll("img").forEach (img => {
+            img.src = img.getAttribute("src").replace(/^\/my-blog\//, "./");
+        });
+    }
+
     const image = document.getElementById("article-image");
 
     if (article.image){
-        image.src = article.image;
+        image.src = article.image.replace(/^\/my-blog\//, "./");
         image.hidden = false;
     }
 

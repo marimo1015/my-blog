@@ -37,7 +37,7 @@ content:
               format: "yyyy/MM/dd"
           - name: body
             label: 記事本文
-            type: text
+            type: rich-text
           - name: image
             label: 画像
             type: image

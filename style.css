@@ -119,3 +119,66 @@ h1 a{
     border-radius: 5px;
 }
 /*記事の画像表示設定*/
+
+/*スマホ向けの画像表示設定*/
+@media (max-width: 600px){
+    header {
+        padding: 12px;
+    }
+
+    nav a {
+        padding: 10px 4px;
+        font-size: 14px;
+        min-width: 0;
+    }
+
+    main {
+        margin: 15px 10px;
+        padding: 12px;
+        box-sizing: border-box;
+        overflow-wrap: anywhere;
+    }
+
+    .article-list li {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    main img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* 記事の装飾設定 */
+#article-body.markdown-body {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+#article-body img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+#article-body h2 {
+    border-left: 5px solid #587b9c;
+    padding: 10px;
+}
+
+#article-body table {
+    border-collapse: collapse;
+    display: block;
+    overflow-x: auto;
+}
+
+#article-body th,
+#article-body td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+#article-body th {
+    background-color: #e9edf1;
+}
