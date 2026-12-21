@@ -23,61 +23,6 @@
       "category": "創作",
       "date": "2026/12/05",
       "body": "イラスト記事の表示テストです"
-    },
-    {
-      "id": 4,
-      "uuid": "e28b298c-7ef0-4491-b269-c0cf3f87d34e",
-      "title": "初めてのCMS投稿",
-      "category": "日記",
-      "date": "2026/12/08",
-      "body": "CMSを使って初めて記事を投稿しました！"
-    },
-    {
-      "id": 5,
-      "uuid": "d5e9e29d-0f3f-4d8a-9d00-006b917eddf3",
-      "title": "スマホから投稿",
-      "category": "日記",
-      "date": "2026/12/11",
-      "body": "テストでスマホから投稿しました！\nキャッシュ対策追加"
-    },
-    {
-      "id": 6,
-      "uuid": "f91183a8-9fb9-484a-9c77-8ebc741496a4",
-      "title": "自動化テスト",
-      "category": "日記",
-      "date": "2026/12/13",
-      "body": "記事投稿の簡略化に成功しました！\nGitHub Desktopの同期テストです。",
-      "image": "/my-blog/images/choco_vegw_0327_02.png"
-    },
-    {
-      "id": 7,
-      "uuid": "900f89d6-acef-4fa3-a7a2-b380c937fe0b",
-      "title": "スマホから画像投稿練習",
-      "category": "日記",
-      "date": "2026/12/14",
-      "body": "スマホから画像投稿が出来るかのテストです",
-      "image": "/my-blog/images/63E61228-5282-4233-B5B1-925676CAC015.png"
-    },
-    {
-      "uuid": "2a751717-5841-4869-9060-1ee5949efe39",
-      "title": "記事ID自動化テスト",
-      "category": "日記",
-      "date": "2026/12/18",
-      "body": "記事IDと投稿日が自動化されました！"
-    },
-    {
-      "uuid": "2c881b78-4207-4837-a4b1-6421217bcf9e",
-      "title": "完全自動化",
-      "category": "ゲーム",
-      "date": "2026/12/18",
-      "body": "投稿が簡単になりました！"
-    },
-    {
-      "uuid": "74895511-aec5-477d-b120-4f14fa28c7e7",
-      "title": "装飾機能のテスト",
-      "category": "日記",
-      "date": "2026/12/21",
-      "body": "## テスト\n\n普通の文章\n\n**太字の文章**\n\n|  |  |  |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n\n画像１\n\n![](/my-blog/images/OIP.webp)\n\n画像２\n\n![](/my-blog/images/gallery01.jpg)"
     }
   ]
 }
