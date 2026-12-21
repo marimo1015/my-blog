@@ -77,8 +77,7 @@
       "title": "装飾機能のテスト",
       "category": "日記",
       "date": "2026/12/21",
-      "body": "## テスト\n\n普通の文章\n\n**太字の文章**\n\n|  |  |  |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |",
-      "image": "/my-blog/images/OIP.webp"
+      "body": "## テスト\n\n普通の文章\n\n**太字の文章**\n\n|  |  |  |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n\n画像１\n\n![](/my-blog/images/OIP.webp)\n\n画像２\n\n![](/my-blog/images/gallery01.jpg)"
     }
   ]
 }
