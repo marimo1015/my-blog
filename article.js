@@ -42,7 +42,7 @@ async function loadArticle() {
         image.hidden = false;
     }
 
-    document.title = article.title + " - My Blog";
+    document.title = article.title + " - まりものブログ";
 }
 
 loadArticle().catch(error => console.error(error));
